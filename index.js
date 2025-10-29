@@ -75,16 +75,6 @@ A passionate traveller, a poor musician, and an avid learner of new technologies
   },
 
   {
-    name: 'Gregory Vint',
-    title: 'Chief Legal & Compliance Officer',
-    description: `Gregory Vint is a corporate lawyer with experience at major corporations and financial institutions in the US and EU.  He was also an attorney at the FDIC, a US banking regulatory, where he advised policy makers on legal issues related to new regulatory initiatives.  After relocating from the US to Estonia in 2018, he worked with EU companies seeking to expand in the US, including a FinTech company that has achieved "unicorn" status.  He also worked on the institutional fixed income desk at JP Morgan advising clients and collaborating with traders to structure trading and investment strategies for large fixed income investors.  Notable legal areas Gregory has addressed include: analyzing the relationship between cryptocurrency and blockchain in the financial industry with US financial laws and regulations, impact of regulatory initiatives on FinTechs and emerging technologies in financial markets, and corporate financing and structuring.
-
- He has a B.A. from Rice University and a J.D. from the University of Texas School of Law.  He is an active member of the State Bar of Texas and completed Level 1 of the Chartered Financial Analyst certification program.`,
-    imgSrc: './images/gregory.jpg',
-    linkedin: '#',
-    xUrl: '#',
-  },
-  {
     name: 'Elay Koren',
     title: 'Strategic Partnerships & Sustainability Advisor',
     description: `Elay Koren is a seasoned environmental manager with over 13 years of experience in environmental management, including more than a decade in leadership roles. He has a proven track record in advancing compliance and sustainability, specializing in policy development related to urban planning and environmental initiatives.
@@ -94,17 +84,6 @@ Elay excels at driving cost-effective waste and energy reduction strategies that
 Elay’s career has seen him appointed as an advisor on climate action and sustainability initiatives at municipal, regional, and corporate levels. Passionate about shaping human engagement in climate adaptation and mitigation, Elay remains dedicated to advancing meaningful climate actions.`,
     imgSrc: './images/elay.jpg',
     linkedin: 'https://www.linkedin.com/in/ek84/',
-    xUrl: '#',
-  },
-  
-   {
-    name: 'Richard C. Allin Jr.',
-    title: 'SVP Institutional Sales & Partnerships',
-    description: `Richard Allin is a seasoned sales and business development leader with over 25 years of experience driving revenue growth for global technology firms. He has built and led high-performing sales teams, developed go-to-market strategies, and expanded market presence across the Americas, Europe, and Asia. Throughout his career, Richard has successfully navigated enterprise software sales, SaaS solutions, and fintech platforms, consistently delivering results in both startup and multinational environments. His expertise lies in relationship management, strategic partnerships, and driving long-term, scalable growth.
-    
-Richard has held executive sales leadership roles at industry-leading companies, including Engage XR, Assentis, Data Explorers, and SunGard/FIS. He has a proven track record of launching new markets, securing major enterprise deals, and mentoring sales teams to exceed targets. Richard holds a BS in Economics/Finance from West Chester University, an MS in International Business from Boston University, and a CSS in Management from Harvard University.`,
-    imgSrc: './images/Richard_Headshot.jpg',
-    linkedin: '#',
     xUrl: '#',
   },
 
@@ -120,17 +99,7 @@ David’s leadership has consistently driven team alignment and long-term growth
     linkedin: '#',
     xUrl: '#',
   },
-
- 
   
-  {
-    name: 'Yuliia Shevchenko',
-    title: 'UX/UI Design Lead',
-    description: `Yuliia is a passionate UX/UI designer focused on creating digital experiences that make an impact. Design is more than just a profession—it's a way to merge creativity and functionality into seamless, user-friendly designs. From mobile apps to enterprise software, Yuliia is dedicated to delivering modern, immaculate designs of the highest standard. With a human-centered approach, Yuliia empathizes with users, identifies their pain points, and crafts solutions that enhance their experience with your brand or product. A lover of travel and living in different countries, Yuliia draws inspiration from diverse cultures to enrich the design process.`,
-    imgSrc: './images/yuliia.jpg',
-    linkedin: 'https://www.linkedin.com/in/uliia-shevchenko/',
-    xUrl: '#',
-  },
   {
     name: 'Sarah Petrik',
     title: 'Director of People & Talent',
